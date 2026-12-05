@@ -1,0 +1,3 @@
+[submodule "treenode"]
+	path = treenode
+	url = https://github.com/borborisovai/treenode.git
