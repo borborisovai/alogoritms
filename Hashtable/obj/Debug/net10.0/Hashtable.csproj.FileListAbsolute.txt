@@ -1,0 +1,14 @@
+/home/deck/Documents/repo/Hashtable/bin/Debug/net10.0/Hashtable
+/home/deck/Documents/repo/Hashtable/bin/Debug/net10.0/Hashtable.deps.json
+/home/deck/Documents/repo/Hashtable/bin/Debug/net10.0/Hashtable.runtimeconfig.json
+/home/deck/Documents/repo/Hashtable/bin/Debug/net10.0/Hashtable.dll
+/home/deck/Documents/repo/Hashtable/bin/Debug/net10.0/Hashtable.pdb
+/home/deck/Documents/repo/Hashtable/obj/Debug/net10.0/Hashtable.GeneratedMSBuildEditorConfig.editorconfig
+/home/deck/Documents/repo/Hashtable/obj/Debug/net10.0/Hashtable.AssemblyInfoInputs.cache
+/home/deck/Documents/repo/Hashtable/obj/Debug/net10.0/Hashtable.AssemblyInfo.cs
+/home/deck/Documents/repo/Hashtable/obj/Debug/net10.0/Hashtable.csproj.CoreCompileInputs.cache
+/home/deck/Documents/repo/Hashtable/obj/Debug/net10.0/Hashtable.dll
+/home/deck/Documents/repo/Hashtable/obj/Debug/net10.0/refint/Hashtable.dll
+/home/deck/Documents/repo/Hashtable/obj/Debug/net10.0/Hashtable.pdb
+/home/deck/Documents/repo/Hashtable/obj/Debug/net10.0/Hashtable.genruntimeconfig.cache
+/home/deck/Documents/repo/Hashtable/obj/Debug/net10.0/ref/Hashtable.dll
